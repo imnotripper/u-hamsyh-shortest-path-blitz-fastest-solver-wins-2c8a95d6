@@ -1,0 +1,37 @@
+{
+  "examples": {
+    "ex1-brief": {
+      "seconds": 0.0322,
+      "pass": true
+    },
+    "ex2-edges": {
+      "seconds": 0.0287,
+      "pass": true
+    },
+    "ex3-single": {
+      "seconds": 0.028,
+      "pass": true
+    },
+    "p1-practice": {
+      "seconds": 0.1471,
+      "pass": true
+    }
+  },
+  "synthetic": {
+    "max_size": {
+      "nodes": 25000,
+      "edges": 60000,
+      "queries": 50000,
+      "reach": 138000,
+      "seconds": 0.263,
+      "naive_seconds": 0.1423,
+      "pass": true,
+      "winner_bar_seconds": 0.5,
+      "winner_bar_met": true
+    },
+    "edge_cases": {
+      "seconds": 0.0317,
+      "pass": true
+    }
+  }
+}
