@@ -43,7 +43,6 @@ MAKEFUN_INPUT_DIR=./sample-in MAKEFUN_OUTPUT_DIR=./sample-out python3 main.py
 | max-synthetic (25k / 60k / 50k) | 0.262 s | PASS — winner-bar 0.5 s MET |
 | edge-cases | 0.037 s | PASS |
 
-![benchmark](docs/benchmark.png)
 
 Full numbers: `docs/benchmark-results.json`.
 
